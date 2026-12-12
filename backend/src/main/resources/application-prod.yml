@@ -1,0 +1,17 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+
+teamsync:
+  cookie:
+    secure: ${COOKIE_SECURE:true}
+    same-site: ${COOKIE_SAME_SITE:None}
+  seed:
+    enabled: false
+
+logging:
+  level:
+    com.teamsync: INFO
+    org.springframework.security: WARN

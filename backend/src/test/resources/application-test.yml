@@ -1,0 +1,28 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:teamsync_test;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DEFAULT_NULL_ORDERING=HIGH
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.H2Dialect
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+teamsync:
+  jwt:
+    secret: dGVzdC1zZWNyZXQta2V5LWZvci10ZWFtc3luYy1qdW5pdC10ZXN0cy0yMDI2
+    access-expiration-ms: 900000
+    refresh-expiration-ms: 604800000
+  cookie:
+    secure: false
+    same-site: Lax
+  cors:
+    allowed-origins: http://localhost:5173,http://localhost:3000
+  seed:
+    enabled: false

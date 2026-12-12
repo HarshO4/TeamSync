@@ -1,0 +1,15 @@
+spring:
+  jpa:
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+
+teamsync:
+  seed:
+    enabled: ${TEAMSYNC_SEED_ENABLED:true}
+
+logging:
+  level:
+    com.teamsync: DEBUG
+    org.springframework.messaging: INFO
